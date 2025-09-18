@@ -1,0 +1,128 @@
+body{
+    background-color: rgb(255, 255, 255);
+}
+
+
+.alert{
+    
+    height: 30px;
+    width: 340px;
+    padding: 10px;
+    font-size: larger;
+    color: red;
+    font-family: sans-serif;
+    
+    margin: auto;
+}
+.main{
+    display: flex;
+    margin:0 auto;
+    border: 2px solid black;
+    width: 350px;
+    height: 500px;
+    margin-top: 100px;
+    background-color: black;
+    border-radius: 15px 15px 15px 15px;
+    box-shadow:0 8px 16px rgb(0, 255, 251);
+    transition: 1.5s;
+
+}
+h2{
+    color: white;
+    font-family: sans-serif;
+    width: 350px;
+    padding-top: 20px;
+    text-align: center;
+
+}
+#text{
+    border: 0 none;
+    background-color: black;
+}
+.Username{
+    color: white;
+    font-size: 20px;
+}
+.Text{
+    padding-left: 25px;
+    padding-right: 25px;
+}
+#password{
+    padding-top: 15px;
+}
+.login{
+    color: black;
+    font-size: 15px;
+    font-family: sans-serif;
+    font-weight: bold;
+    width: 300px;height: 30px;
+    border-radius: 20px 20px 20px 20px;
+    border: none;
+    background-color: rgb(0, 255, 251);
+    transition: 1s;
+    box-shadow: 0 4px 8px rgb(0, 255, 251) ;
+    
+}
+.submit{
+    color: white;
+    font-family: sans-serif;
+    width: 350px;
+    padding-top: 20px;
+    text-align: center;
+    padding-top: 30px;
+}
+p{
+    color: white;
+    padding-left: 65px;
+}
+.sign{
+    display: inline-block;
+    
+}
+a{
+    padding-left: 10px;
+    color: rgb(28, 236, 236);
+}
+.main:hover{
+    box-shadow:0 10px 20px chartreuse;
+}
+footer{
+    
+    color: white;
+}
+#instgram{
+    font-size: 30px;
+    box-shadow: 0 4px 8px;
+    border-radius:50%;
+    transition: 0.5s;
+    
+}
+.icon{
+    display: inline-block;
+    margin-top: 80px;
+    margin-left: 30px;
+    padding-left: 14px;
+}
+.icn{
+    display: inline-block;
+    margin-top: 50px;
+    margin-left: 30px;
+    padding-left: 14px;
+    
+}
+input{
+    color: white;
+    font-weight: bold;
+    font-size: 15px;
+    
+}
+input:focus{
+    outline:none
+}
+.login:hover{
+    background-color: chartreuse;
+    box-shadow: 0 2px 8px chartreuse;
+}
+#instgram:hover{
+    box-shadow: 2px 8px 16px rgb(226, 90, 165);
+}

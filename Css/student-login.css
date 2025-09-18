@@ -1,0 +1,196 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+img{
+    width: 130px;
+    height: 100px;  
+}
+#nave{
+    height: 120px;
+    display: flex;
+    
+    
+}
+.div{
+    margin-left: 30px;
+    width: 160px;
+    height: 110px;
+    
+}
+#nave-image{
+width: 130px;
+height: 110px;
+}
+.flex{
+
+    display: flex;
+    margin: auto;
+    width: 1200px;
+    height: 55px; 
+    background-color: rgb(55, 54, 54);
+    padding-top: 12px;
+    border-radius: 15px 15px 15px 15px;
+}
+.flex div{
+    margin-left: 20px;
+    font-size: 17px;
+    height: 30px;
+    width: 85px;
+    
+    padding-top: 13px;
+   background-color: transparent;
+    color: white;
+    text-align: center;
+    border-radius:12px 12px 12px 12px;  
+}
+.flex div:hover{
+    cursor: pointer;
+    border: 2px solid white;
+    box-shadow: 0 2px 3px white;
+    opacity: 0.7;
+}    
+a{
+    text-decoration: none;
+}
+nav{
+    background-color: rgb(27, 26, 26);
+}
+
+
+
+
+
+
+.main{
+    display: flex;
+    margin-left: 150px;
+    border: 2px solid black;
+    width: 350px;
+    height: 500px;
+    margin-top: 30px;
+    background-color: black;
+    border-radius: 15px 15px 15px 15px;
+    
+    transition: 1.5s;
+
+}
+h2{
+    color: white;
+    font-family: sans-serif;
+    width: 350px;
+    padding-top: 20px;
+    text-align: center;
+
+}
+#text{
+    border: 0 none;
+    background-color: black;
+}
+.Username{
+    color: white;
+    font-size: 20px;
+}
+.Text{
+    padding-top: 25px;
+    padding-left: 25px;
+    padding-right: 25px;
+}
+#password{
+    padding-top: 25px;
+}
+.login{
+    color: black;
+    font-size: 15px;
+    font-family: sans-serif;
+    font-weight: bold;
+    width: 300px;height: 30px;
+    border-radius: 20px 20px 20px 20px;
+    border: none;
+    background-color: rgb(0, 255, 251);
+    transition: 1s;
+    box-shadow: 0 4px 8px rgb(0, 255, 251) ;
+    cursor: pointer;
+    
+}
+.submit{
+    color: white;
+    font-family: sans-serif;
+    width: 350px;
+    padding-top: 20px;
+    text-align: center;
+    padding-top: 30px;
+}
+p{
+    color: white;
+    padding-left: 65px;
+    padding-top: 25px;
+}
+.sign{
+    display: inline-block;
+    
+}
+a{
+    padding-left: 10px;
+    color: rgb(28, 236, 236);
+}
+.main:hover{
+    box-shadow:0 10px 20px black;
+}
+footer{
+    
+    color: white;
+}
+#instgram{
+    font-size: 30px;
+    opacity: 0.6;
+    
+}
+.icon{
+    display: inline-block;
+    margin-top: 80px;
+    margin-left: 30px;
+    padding-left: 14px;
+}
+.icn{
+    display: inline-block;
+    margin-top: 30px;
+    margin-left: 30px;
+    padding-left: 14px;
+    
+}
+input{
+    color: white;
+    font-weight: bold;
+    font-size: 15px;
+    
+}
+input:focus{
+    outline:none
+}
+.login:hover{
+    background-color: chartreuse;
+    box-shadow: 0 2px 8px chartreuse;
+}
+#instgram:hover{
+    opacity: 1;
+    cursor: pointer;
+}
+
+#main1{
+    display: flex;
+    flex-direction: row;
+    gap: 100px;
+}
+.lower-image img{
+    width: 800px;
+    height: 560px;
+    
+    margin-top: 20px;
+
+}
+
+.stu-role{
+    display: none;
+}

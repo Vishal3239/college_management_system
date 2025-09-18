@@ -1,0 +1,40 @@
+echo "<pre>";
+print_r($result);
+echo "</pre>";
+die();
+
+$total_file = count($_FILES['docfile']['name']);
+            for($i = 0; $i < $total_file; $i++){
+                $file_name = $_FILES['docfile']['name'][$i];
+                $file_tmp = $_FILES['docfile']['tmp_name'][$i];
+                $file_size = $_FILES['docfile']['size'][$i];
+                $file_ext = strtolower(pathinfo($file_name, PATHINFO_EXTENSION));
+
+                $allowed = array("jpg","jpeg","png");
+               // if(isset($_POST['submit'])){
+
+                if(in_array($file_ext,$allowed)){
+                    if($file_size <= 2*1024*1024){
+                        $upload_dir = "upload/".$student_id."/";
+                        if(!is_dir($upload_dir)){
+                            mkdir($upload_dir,0777,true);
+                        }
+
+                        $new_file_path = $upload_dir.$file_name;
+
+                        if(move_uploaded_file($file_tmp,$new_file_path)){
+                            $insert_file = "INSERT INTO student_documents(student_id, file_name, file_path)
+                            VALUES ('$student_id', '$file_name', '$new_file_path')";
+                            mysqli_query($conn, $insert_file);
+                        }
+                    }else{
+                        echo "<p style = 'color:red;'>$file_name skipped(file size > 2MB)</p>";
+                    }
+                }else{
+                    echo "<p style = 'color:red;'>$file_name skipped(only jpg, jpeg, png allowed)</p>";
+                }
+            }
+            echo "<h3 style = 'color:green;'>Student added successfully with documents </h3>";
+        }else{
+            echo "Error:".mysqli_error($conn);
+        }
